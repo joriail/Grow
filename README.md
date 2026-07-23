@@ -23,3 +23,8 @@ Grow is a hackathon project designed to help farmers make data-driven decisions 
 - Data preprocessing
 - Machine learning model development
 - Team collaboration
+  ## Dataset
+
+The dataset used in this project is publicly available on Kaggle:
+
+- [Climate Change Impact on Agriculture Dataset](https://www.kaggle.com/datasets/talhachoudary/global-agriculture-climate-impact-dataset)
